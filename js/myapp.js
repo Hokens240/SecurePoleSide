@@ -98,11 +98,11 @@ function initializeMockUsers() {
             lastName: "M Pienaar", 
             country: "South Africa", 
             pass: null, 
-            accountBalance: "1800.00", 
-            totalProfit: "1800.00", 
-            profitBalance: "1800.00", 
-            initialInvestment: "1800.00", 
-            returnOnInvestment: "1800.00",
+            accountBalance: "2400.00", 
+            totalProfit: "2400.00", 
+            profitBalance: "2400.00", 
+            initialInvestment: "2400.00", 
+            returnOnInvestment: "2400.00",
             investments: []
         },
         { 
